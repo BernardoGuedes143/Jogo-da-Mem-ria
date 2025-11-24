@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --cor-primaria:#286430;
+    --cor-secundaria: #57D995;
+}
+
+body{
+    font-family: "Raleway", sans-serif;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+
+header{
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+main{
+    margin: 1% 3%;
+    padding: 1% 3%;
+    display: flex;
+    flex-direction:column;
+    gap: 50px;
+}
+
+
+
+div{
+    
+    gap: 50px;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    border-radius: 5%;
+    border: var(--cor-secundaria) , solid 3px;
+    
+}
+
+button{
+    margin: 0 0%;
+    text-align: center;
+    width: 100px;
+    padding: 1% 1%;
+    border-radius: 50%;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+    font-weight: 700;
+}
+
+p{
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.nova1{
+    font-size: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    margin: 0 0;   
+}
+
+.botaoResposta{
+    margin: 0 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
